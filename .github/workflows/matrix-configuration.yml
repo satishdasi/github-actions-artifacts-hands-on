@@ -20,5 +20,5 @@ jobs:
             - name: Echo Docker details
               run: docker info
 
-            - name: Run images
+            - name: Run images1
               run: docker run hello-world
